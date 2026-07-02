@@ -1,0 +1,14 @@
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.GeneratedMSBuildEditorConfig.editorconfig
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.AssemblyInfoInputs.cache
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.AssemblyInfo.cs
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.csproj.CoreCompileInputs.cache
+D:\Visual\Arbol\Arbol\bin\Debug\net10.0\Arbol.exe
+D:\Visual\Arbol\Arbol\bin\Debug\net10.0\Arbol.deps.json
+D:\Visual\Arbol\Arbol\bin\Debug\net10.0\Arbol.runtimeconfig.json
+D:\Visual\Arbol\Arbol\bin\Debug\net10.0\Arbol.dll
+D:\Visual\Arbol\Arbol\bin\Debug\net10.0\Arbol.pdb
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.dll
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\refint\Arbol.dll
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.pdb
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\Arbol.genruntimeconfig.cache
+D:\Visual\Arbol\Arbol\obj\Debug\net10.0\ref\Arbol.dll
