@@ -1,33 +1,22 @@
 ﻿using Arbol;
 internal class Program
 {
-    public static BTree miArbol = new BTree(2); // Grado 2
-
+    public static Arbol.BTree miArbol = new Arbol.BTree(2);
     static void Main(string[] args)
     {
         int op;
         do
         {
-            Console.WriteLine("\n--- Menú B-Tree (Grupo 5) ---");
-            Console.WriteLine("1. Insertar edad");
-            Console.WriteLine("2. Mostrar Árbol");
-            Console.WriteLine("3. Salir");
-            Console.Write("Opción: ");
+            Console.WriteLine("\n--- Menú B-Tree ---");
+            Console.WriteLine("1. Insertar | 2. Buscar | 3. Eliminar | 4. Mostrar | 5. Salir");
             op = int.Parse(Console.ReadLine());
-
             switch (op)
             {
-                case 1:
-                Console.Write("Edad: ");
-                miArbol.Insertar(int.Parse(Console.ReadLine()));
-                break;
-                case 2:
-                    if (miArbol.root != null)
-                        miArbol.ImprimirArbol(miArbol.root);
-                    else
-                        Console.WriteLine("El árbol está vacío.");
-                    break;
+                case 1: Console.Write("Valor: "); miArbol.Insertar(int.Parse(Console.ReadLine())); break;
+                case 2: Console.Write("Buscar: "); Console.WriteLine(miArbol.Buscar(int.Parse(Console.ReadLine())) ? "Encontrado" : "No encontrado"); break;
+                case 3: Console.Write("Eliminar: "); miArbol.Eliminar(int.Parse(Console.ReadLine())); break;
+                case 4: miArbol.ImprimirArbol(miArbol.root); break;
             }
-        } while (op != 3);
+        } while (op != 5);
     }
 }

@@ -10,7 +10,6 @@ namespace Arbol
         public ChildNode ChildrenHead;
         public bool IsLeaf => ChildrenHead == null;
 
-        // --- NUEVO MÉTODO ---
         public int GetKeyCount()
         {
             int count = 0;
@@ -18,6 +17,7 @@ namespace Arbol
             while (current != null) { count++; current = current.Next; }
             return count;
         }
+
         public void InsertKey(int key)
         {
             KeyNode newNode = new KeyNode(key);
@@ -30,9 +30,7 @@ namespace Arbol
             {
                 KeyNode current = KeysHead;
                 while (current.Next != null && current.Next.Key < key)
-                {
                     current = current.Next;
-                }
                 newNode.Next = current.Next;
                 current.Next = newNode;
             }

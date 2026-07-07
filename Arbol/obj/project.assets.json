@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Visual\\Arbol\\Arbol\\Arbol.csproj",
+      "projectUniqueName": "C:\\Users\\loisf\\Downloads\\Arbol\\Arbol\\Arbol.csproj",
       "projectName": "Arbol",
-      "projectPath": "D:\\Visual\\Arbol\\Arbol\\Arbol.csproj",
+      "projectPath": "C:\\Users\\loisf\\Downloads\\Arbol\\Arbol\\Arbol.csproj",
       "packagesPath": "C:\\Users\\loisf\\.nuget\\packages\\",
-      "outputPath": "D:\\Visual\\Arbol\\Arbol\\obj\\",
+      "outputPath": "C:\\Users\\loisf\\Downloads\\Arbol\\Arbol\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
